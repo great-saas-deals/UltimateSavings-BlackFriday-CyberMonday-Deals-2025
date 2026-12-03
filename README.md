@@ -681,6 +681,26 @@ Feel free to add your app's deal below in the relevant section. Please follow th
 
 ---
 
+
+
+### ⚡ Taskade: AI workspace with Taskade Genesis apps
+
+**Description:** Taskade Genesis turns one prompt into a working app you can host and share. Taskade EVE is the agent in the workspace. It remembers the work and runs the next step. Automations connect the tools you already use. Works on web, Mac, iOS, and Android.
+
+**Key Features:**
+
+- 📱 Build apps from one prompt: CRM, client portals, booking pages, and more
+- 🤖 Taskade EVE agents with workspace memory and automations
+- 🔗 Publish apps and use your own domain on a paid plan
+- 👥 Multiple project views for tasks, docs, and teams
+
+**Deal:** 💰 **30% OFF** the first invoice on yearly plans for new subscribers
+**Coupon Code:** CYBER
+**Link:** https://www.taskade.com/pricing
+**Valid:** Through December 31, 2026 (Max monthly qualifies; Monthly Starter, Pro, and Business excluded)
+
+---
+
 ## 🔖 Places to List Your Black Friday Deals
 
 | # | Platform                                                                                             |
